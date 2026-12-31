@@ -1,0 +1,17 @@
+{
+  "name": "skyverse",
+  "version": "1.0.0",
+  "description": "SKYVERSE flight booking website",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "jsonwebtoken": "^9.0.3",
+    "nodemailer": "^11.1.0"
+  }
+}

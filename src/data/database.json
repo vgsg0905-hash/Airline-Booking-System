@@ -1,0 +1,151 @@
+{
+  "users": [
+    {
+      "id": "1798199750810",
+      "name": "jlkhjhjkhjk",
+      "email": "njnjbjkbbb@gmail.com",
+      "password": "$2a$10$97B8Ya5jLGopONfR0j0bLOuL2wuFmOEQm6HJVNM0qjKFmJsTjD2Du"
+    }
+  ],
+  "bookings": [
+    {
+      "bookingId": "SKY1DE881F3",
+      "userId": "1798199750810",
+      "passengerName": "jlkhjhjkhjk",
+      "passengerEmail": "njnjbjkbbb@gmail.com",
+      "flight": {
+        "id": "SV 450",
+        "carrier": "SKYVERSE AIR",
+        "from": "Delhi",
+        "to": "Paris",
+        "fromCode": "DEL",
+        "toCode": "CDG",
+        "dateISO": "2027-01-01",
+        "depart": "05:50",
+        "arrive": "10:20",
+        "dayShift": 0,
+        "dur": 540,
+        "stops": 0,
+        "price": 65570,
+        "pax": 4,
+        "cls": "Premium Economy",
+        "round": true,
+        "retISO": "2027-01-08",
+        "retDepart": "",
+        "passengers": [
+          "jlkhjhjkhjk",
+          "ssskkk",
+          "pppkkkk",
+          "beauvh cgv jhghv vj t"
+        ],
+        "phone": "512556252356235",
+        "coupon": null
+      },
+      "seat": "8B, 8C, 8D, 8F",
+      "total": 286718,
+      "createdAt": "2026-12-25T12:58:47.697Z"
+    },
+    {
+      "bookingId": "SKY2E072D49",
+      "userId": "1798199750810",
+      "passengerName": "jlkhjhjkhjk",
+      "passengerEmail": "njnjbjkbbb@gmail.com",
+      "flight": {
+        "id": "MJ 272",
+        "carrier": "Meridian Jet",
+        "from": "Delhi",
+        "to": "Mumbai",
+        "fromCode": "DEL",
+        "toCode": "BOM",
+        "dateISO": "2027-01-01",
+        "depart": "11:40",
+        "arrive": "13:42",
+        "dayShift": 0,
+        "dur": 122,
+        "stops": 0,
+        "price": 10830,
+        "pax": 1,
+        "cls": "Economy",
+        "round": true,
+        "retISO": "2027-01-08",
+        "retDepart": "",
+        "passengers": [
+          "jlkhjhjkhjk"
+        ],
+        "phone": "512556252356235",
+        "coupon": null
+      },
+      "seat": "5E",
+      "total": 11696,
+      "createdAt": "2026-12-25T12:17:28.257Z"
+    },
+    {
+      "bookingId": "SKY2011CD5D",
+      "userId": "1798199750810",
+      "passengerName": "jlkhjhjkhjk",
+      "passengerEmail": "njnjbjkbbb@gmail.com",
+      "flight": {
+        "id": "MJ 616",
+        "carrier": "Meridian Jet",
+        "from": "Delhi",
+        "to": "Dubai",
+        "fromCode": "DEL",
+        "toCode": "DXB",
+        "dateISO": "2027-01-04",
+        "depart": "22:35",
+        "arrive": "00:28",
+        "dayShift": 1,
+        "dur": 203,
+        "stops": 0,
+        "price": 18150,
+        "pax": 1,
+        "cls": "Economy",
+        "round": true,
+        "retISO": "2027-01-11",
+        "retDepart": "",
+        "passengers": [
+          "jlkhjhjkhjk"
+        ],
+        "phone": "512556252356235",
+        "coupon": null
+      },
+      "seat": "4E",
+      "total": 19602,
+      "createdAt": "2026-12-25T11:56:36.282Z"
+    },
+    {
+      "bookingId": "SKY3B3C7FE9",
+      "userId": "1798199750810",
+      "passengerName": "jlkhjhjkhjk",
+      "passengerEmail": "njnjbjkbbb@gmail.com",
+      "flight": {
+        "id": "ZJ 689",
+        "carrier": "Zephyr Airways",
+        "from": "Delhi",
+        "to": "Dubai",
+        "fromCode": "DEL",
+        "toCode": "DXB",
+        "dateISO": "2027-01-04",
+        "depart": "08:15",
+        "arrive": "10:08",
+        "dayShift": 0,
+        "dur": 203,
+        "stops": 0,
+        "price": 15470,
+        "pax": 1,
+        "cls": "Economy",
+        "round": true,
+        "retISO": "2027-01-11",
+        "retDepart": "",
+        "passengers": [
+          "jlkhjhjkhjk"
+        ],
+        "phone": "512556252356235",
+        "coupon": null
+      },
+      "seat": "4D",
+      "total": 16708,
+      "createdAt": "2026-12-25T11:56:05.126Z"
+    }
+  ]
+}
