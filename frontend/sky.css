@@ -1,0 +1,44 @@
+/* SKYVERSE shared navigation bar. Used by index.html and app.html.
+   Everything is prefixed "sk-" so it cannot clash with your existing styles. */
+.sk-top,.sk-tabbar{
+  --k-glass:#fffaf0ee;--k-ink:#0c1c44;--k-muted:#59647e;--k-accent:#8a5a0b;--k-line:#b9842f45;--k-shadow:0 18px 45px #0c1c4418;
+  font-family:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;line-height:1.5;color:var(--k-ink);
+}
+body.dark .sk-top,body.dark .sk-tabbar{
+  --k-glass:#061027e8;--k-ink:#eef2fc;--k-muted:#a9b5d1;--k-accent:#f0bd66;--k-line:#f0bd6633;--k-shadow:0 20px 55px #0008;
+}
+.sk-top *,.sk-tabbar *{box-sizing:border-box}
+.sk-top a,.sk-tabbar a{text-decoration:none;color:inherit}
+.sk-top button,.sk-tabbar button{font:inherit;color:inherit;cursor:pointer}
+
+/* hide the old header once the new one is in place (it is hidden, not deleted) */
+body.sk-on .topbar:not(.sk-top){display:none!important}
+
+.sk-top{position:sticky;top:0;z-index:45;background:var(--k-glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--k-line)}
+.sk-in{max-width:1180px;margin:0 auto;padding:0 20px;height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.sk-brand{display:flex;align-items:center;gap:10px;font:700 18px 'Playfair Display',Georgia,serif;letter-spacing:.16em;color:var(--k-accent)}
+.sk-brand i{font-style:normal;width:34px;height:34px;border:1px solid var(--k-accent);border-radius:50%;display:grid;place-items:center;font-size:16px}
+.sk-nav{display:flex;gap:4px}
+.sk-nav a,.sk-tabbar a{display:flex;align-items:center;gap:8px;border-radius:999px;color:var(--k-muted);font-weight:500;transition:.2s}
+.sk-nav a{padding:10px 16px;font-size:15px}
+.sk-nav a:hover,.sk-tabbar a:hover{color:var(--k-ink)}
+.sk-nav a[aria-current=page],.sk-tabbar a[aria-current=page]{background:linear-gradient(180deg,#ffdc98,#dc9d45);color:#14100a;font-weight:700}
+.sk-tools{display:flex;align-items:center;gap:10px}
+.sk-icon{width:42px;height:42px;border-radius:50%;border:1px solid var(--k-line);background:transparent;font-size:18px;display:grid;place-items:center;padding:0}
+.sk-icon:hover{border-color:#f0bd66}
+.sk-me{min-width:42px;height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--k-accent);background:transparent;color:var(--k-accent);font-weight:700}
+.sk-me.has{padding:0;width:42px}
+.sk-top :focus-visible,.sk-tabbar :focus-visible{outline:2px solid #f0bd66;outline-offset:3px}
+
+.sk-tabbar{display:none;position:fixed;left:10px;right:10px;bottom:10px;z-index:48;background:var(--k-glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--k-line);border-radius:24px;padding:6px;box-shadow:var(--k-shadow);gap:2px}
+.sk-tabbar a{flex:1;flex-direction:column;gap:2px;padding:8px 2px;border-radius:18px;font-size:12px;text-align:center;justify-content:center}
+
+@media(max-width:860px){
+  .sk-nav{display:none}
+  .sk-tabbar{display:flex}
+  body.sk-on{padding-bottom:92px}
+}
+@media(max-width:700px){.sk-in{padding:0 16px}}
+@media(prefers-reduced-motion:reduce){.sk-top *,.sk-tabbar *{transition:none!important}}
+@media(max-width:1120px){.sk-nav a{padding:10px 12px;font-size:14px;gap:6px}.sk-in{gap:10px}}
+@media(max-width:960px){.sk-nav a svg{display:none}.sk-nav a{padding:10px}}
