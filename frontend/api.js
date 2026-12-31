@@ -8,7 +8,7 @@ const API = (() => {
         async request(path, body) {
             let res;
             try {
-                res = await fetch("/api" + path, {
+                res = await fetch(" https://skyverse-backend-1.onrender.com/api" + path, {
                     method: body ? "POST" : "GET",
                     headers: {
                         "Content-Type": "application/json",
