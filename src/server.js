@@ -1,3 +1,5 @@
+npm install cors
+const cors = require("cors");
 const express = require("express");
 const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
@@ -84,6 +86,10 @@ async function sendTicket(b) {
 
 /* ---------- app ---------- */
 const app = express();
+app.use(cors({
+    origin: "https://YOUR-FRONTEND.vercel.app"
+}));
+
 app.use(express.json());
 
 const publicUser = u => ({ id: u.id, name: u.name, email: u.email });
